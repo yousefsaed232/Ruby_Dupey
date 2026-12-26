@@ -171,8 +171,6 @@ Name: ${name}
 Phone: ${phone}
 Governorate: ${governorate}
 Address: ${address}
-// Google Maps Location: ${location}
-
 ORDER DETAILS
 `;
 
