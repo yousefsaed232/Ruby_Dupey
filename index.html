@@ -13,6 +13,10 @@
     <!-- Website Favicon -->
     <link rel="icon" type="image/jpeg" href=images/Logo.jpeg>
 
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+
     <link
         href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap"
         rel="stylesheet">
@@ -92,7 +96,9 @@
         </div>
 
     </section>
-
+    <section class="beauty-quote">
+        <p>Beauty should not only look good, but feel good too❤️</p>
+    </section>
 
     <!-- ABOUT SECTION -->
     <section class="about section" id="about">
@@ -102,6 +108,7 @@
             <img src="images/WhatsApp Image 2026-12-12 at 9.29.23 AM.jpeg" alt="Ruby Dupey Brand">
 
         </div> -->
+
 
         <div class="about-content">
 
@@ -114,9 +121,8 @@
             </h2>
 
             <p>
-                Ruby Dupey is more than just a beauty brand.
-                It's about confidence, elegance, and expressing
-                your own unique style.
+                Born from a pharmacist’s passion for beauty and science, Ruby Dupey brings together effective lip care,
+                beautiful colors, and a touch of luxury
             </p>
 
             <p>
@@ -171,8 +177,8 @@
                         <span class="discount">32.5% OFF</span>
                     </div>
 
-                    <button class="order-btn" data-product="Shade 01 - Chocolate">
-                        ORDER NOW
+                    <button class="add-to-cart-btn" data-product="Chocolate">
+                        ADD TO CART
                     </button>
                 </div>
 
@@ -194,8 +200,8 @@
                         <span class="old-price">400 EGP</span>
                         <span class="discount">32.5% OFF</span>
                     </div>
-                    <button class="order-btn" data-product="Shade 02 - Strawberry">
-                        ORDER NOW
+                    <button class="add-to-cart-btn" data-product="Strawberry">
+                        ADD TO CART
                     </button>
                 </div>
 
@@ -217,8 +223,8 @@
                         <span class="old-price">400 EGP</span>
                         <span class="discount">32.5% OFF</span>
                     </div>
-                    <button class="order-btn" data-product="Shade 03 - Prinky Nude">
-                        ORDER NOW
+                    <button class="add-to-cart-btn" data-product="Prinky Nude">
+                        ADD TO CART
                     </button>
                 </div>
 
@@ -240,8 +246,8 @@
                         <span class="old-price">400 EGP</span>
                         <span class="discount">32.5% OFF</span>
                     </div>
-                    <button class="order-btn" data-product="Shade 04 - Late">
-                        ORDER NOW
+                    <button class="add-to-cart-btn" data-product="Late">
+                        ADD TO CART
                     </button>
                 </div>
 
@@ -263,8 +269,8 @@
                         <span class="old-price">400 EGP</span>
                         <span class="discount">32.5% OFF</span>
                     </div>
-                    <button class="order-btn" data-product="Shade 05 - Wine Red">
-                        ORDER NOW
+                    <button class="add-to-cart-btn" data-product="Wine Red">
+                        ADD TO CART
                     </button>
                 </div>
 
@@ -308,6 +314,89 @@
             </a>
 
         </div>
+
+    </section>
+
+    <!-- SHOPPING CART -->
+    <section class="checkout-section" id="checkout">
+
+        <div class="section-heading">
+            <span class="subtitle">YOUR SHOPPING BAG</span>
+            <h2>Your <span>Cart</span></h2>
+        </div>
+
+        <div id="cartItems">
+            <p>Your cart is empty.</p>
+        </div>
+
+        <div class="cart-summary">
+            <h3>Products Total: <span id="productsTotal">0</span> EGP</h3>
+        </div>
+
+        <hr>
+
+        <h2>Delivery Information</h2>
+
+        <form id="checkoutForm">
+
+            <label for="customerName">Full Name</label>
+            <input type="text" id="customerName" placeholder="Enter your full name" required>
+
+            <label for="customerPhone">Phone Number</label>
+            <input type="tel" id="customerPhone" placeholder="01XXXXXXXXX" required>
+
+            <label for="governorate">Governorate</label>
+
+            <select id="governorate" required>
+                <option value="">Choose your governorate</option>
+                <option value="Cairo">Cairo</option>
+                <option value="Alexandria">Alexandria</option>
+                <option value="Giza">Giza</option>
+                <option value="Qalyubia">Qalyubia</option>
+                <option value="Beheira">Beheira</option>
+                <option value="Kafr El Sheikh">Kafr El Sheikh</option>
+                <option value="Dakahlia">Dakahlia</option>
+                <option value="Damietta">Damietta</option>
+                <option value="Port Said">Port Said</option>
+                <option value="Ismailia">Ismailia</option>
+                <option value="Suez">Suez</option>
+                <option value="Sharqia">Sharqia</option>
+                <option value="Gharbia">Gharbia</option>
+                <option value="Monufia">Monufia</option>
+                <option value="Fayoum">Fayoum</option>
+                <option value="Beni Suef">Beni Suef</option>
+                <option value="Minya">Minya</option>
+                <option value="Assiut">Assiut</option>
+                <option value="Sohag">Sohag</option>
+                <option value="Qena">Qena</option>
+                <option value="Luxor">Luxor</option>
+                <option value="Aswan">Aswan</option>
+                <option value="Red Sea">Red Sea</option>
+                <option value="New Valley">New Valley</option>
+                <option value="Matrouh">Matrouh</option>
+                <option value="North Sinai">North Sinai</option>
+                <option value="South Sinai">South Sinai</option>
+            </select>
+
+            <label for="customerAddress">Full Address</label>
+            <textarea id="customerAddress" placeholder="Street, building, floor, apartment..." required></textarea>
+
+
+            <label for="orderNotes">Additional Notes (Optional)</label>
+            <textarea id="orderNotes" placeholder="Any additional delivery instructions..."></textarea>
+
+            <div class="delivery-summary">
+                <p>Products Total: <span id="checkoutProductsTotal">0</span> EGP</p>
+                <p>Delivery Fee: <span id="deliveryFee">0</span> EGP</p>
+                <h3>Grand Total: <span id="grandTotal">0</span> EGP</h3>
+            </div>
+
+            <button type="submit" class="checkout-btn">
+                CONFIRM ORDER ON WHATSAPP
+            </button>
+
+
+        </form>
 
     </section>
 
