@@ -1,41 +1,31 @@
 
-// =================================
-// RUBY DUPEY - WEBSITE SETTINGS
-// =================================
+// WEBSITE CONTACT SETTINGS
 
 const settings = {
 
-    whatsapp: "9665XXXXXXXX",
+    whatsapp: "201202844027",
 
-    instagram: "https://instagram.com/yourpage",
-
-    facebook: "https://facebook.com/yourpage",
-
-    email: "yourmail@gmail.com"
+    instagram: "https://www.instagram.com/ruby_dupey.eg/"
 
 };
 
 
-// =================================
 // WHATSAPP ORDER SYSTEM
-// =================================
 
 function orderProduct(productName) {
-
-    const phone = settings.whatsapp;
 
     const message =
         `Hello Ruby Dupey! I want to order: ${productName}`;
 
     const url =
-        `https://wa.me/${phone}?text=${encodeURIComponent(message)}`;
+        `https://wa.me/${settings.whatsapp}?text=${encodeURIComponent(message)}`;
 
     window.open(url, "_blank");
 
 }
 
 
-// Connect products with WhatsApp
+// PRODUCT ORDER BUTTONS
 
 const orderButtons = document.querySelectorAll(".order-btn");
 
@@ -52,9 +42,7 @@ orderButtons.forEach(button => {
 });
 
 
-// =================================
 // SOCIAL MEDIA LINKS
-// =================================
 
 document.getElementById("whatsappLink").href =
     `https://wa.me/${settings.whatsapp}`;
@@ -62,16 +50,8 @@ document.getElementById("whatsappLink").href =
 document.getElementById("instagramLink").href =
     settings.instagram;
 
-document.getElementById("facebookLink").href =
-    settings.facebook;
 
-document.getElementById("emailLink").href =
-    `mailto:${settings.email}`;
-
-
-// =================================
 // MOBILE MENU
-// =================================
 
 const menuBtn = document.getElementById("menuBtn");
 
@@ -82,9 +62,6 @@ menuBtn.addEventListener("click", function () {
     navLinks.classList.toggle("active");
 
 });
-
-
-// Close menu after clicking a link
 
 document.querySelectorAll(".nav-links a").forEach(link => {
 
