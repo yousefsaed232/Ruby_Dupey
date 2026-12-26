@@ -425,3 +425,364 @@ body {
     }
 
 }
+
+/* ================================
+   RUBY DUPEY - LUXURY HOME DESIGN
+================================ */
+
+/* NAVBAR */
+
+.navbar {
+    height: 90px;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 25px;
+    background: #ffffff;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+/* MENU LEFT */
+
+.menu-btn {
+    display: block;
+    background: none;
+    border: none;
+    font-size: 27px;
+    color: #25151b;
+    cursor: pointer;
+    width: 35px;
+}
+
+/* LOGO CENTER */
+
+.logo {
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.logo img {
+    width: 125px;
+    height: 75px;
+    object-fit: contain;
+}
+
+/* NAV LINKS */
+
+.nav-links {
+    display: none;
+    position: absolute;
+    top: 90px;
+    left: 0;
+    width: 100%;
+    background: white;
+    flex-direction: column;
+    padding: 25px;
+    gap: 25px;
+    text-align: center;
+    box-shadow: 0 10px 20px #00000010;
+}
+
+.nav-links.active {
+    display: flex;
+}
+
+.nav-links a {
+    color: #40172b;
+    text-decoration: none;
+    font-size: 15px;
+}
+
+/* RIGHT ICONS */
+
+.nav-icons {
+    display: flex;
+    align-items: center;
+    gap: 22px;
+}
+
+.nav-icons a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.nav-icons svg {
+    width: 25px;
+    height: 25px;
+    fill: none;
+    stroke: #25151b;
+    stroke-width: 1.8;
+}
+
+
+/* HERO BANNER */
+
+.hero {
+    width: 100%;
+    height: 480px;
+    min-height: unset;
+    padding: 0;
+    position: relative;
+    overflow: hidden;
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+    background: #e8a0b8;
+}
+
+/* HERO IMAGE */
+
+.hero-bg {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+}
+
+/* IMAGE OVERLAY */
+
+.hero-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        to top,
+        rgba(50, 10, 25, 0.35),
+        transparent 50%
+    );
+}
+
+/* HERO CONTENT */
+
+.hero-content {
+    position: relative;
+    z-index: 2;
+    text-align: center;
+    width: 100%;
+    padding: 30px 20px 35px;
+}
+
+/* Hide text for clean editorial banner */
+
+.hero-content h1,
+.hero-subtitle,
+.hero-decoration {
+    display: none;
+}
+
+/* SHOP NOW BUTTON */
+
+.hero-btn {
+    display: inline-block;
+    text-decoration: none;
+    background: #861331;
+    color: white;
+    padding: 18px 40px;
+    border-radius: 40px;
+    font-family: 'Playfair Display', serif;
+    font-size: 15px;
+    letter-spacing: 1px;
+    transition: 0.3s;
+}
+
+.hero-btn:hover {
+    background: #571022;
+    transform: scale(1.04);
+}
+
+
+/* PRODUCTS SECTION */
+
+.products {
+    background: white;
+    padding: 60px 5%;
+}
+
+.section-heading {
+    margin-bottom: 40px;
+}
+
+.section-heading h2 {
+    font-size: 35px;
+    color: #40172b;
+}
+
+.section-heading p {
+    font-size: 13px;
+}
+
+/* PRODUCT GRID */
+
+.products-container {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 35px 15px;
+}
+
+/* PRODUCT CARD */
+
+.product-card {
+    background: white;
+    padding: 0;
+    border: none;
+    box-shadow: none;
+    text-align: center;
+    transition: 0.3s;
+}
+
+.product-card:hover {
+    transform: translateY(-5px);
+    box-shadow: none;
+}
+
+/* PRODUCT IMAGE */
+
+.product-image {
+    width: 100%;
+    height: 250px;
+    background: white;
+    overflow: hidden;
+    position: relative;
+}
+
+.product-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    transition: 0.4s;
+}
+
+.product-card:hover .product-image img {
+    transform: scale(1.05);
+}
+
+/* PRODUCT DETAILS */
+
+.product-info {
+    padding: 15px 5px;
+}
+
+.product-info h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 19px;
+    color: #25151b;
+}
+
+.product-info p {
+    font-size: 14px;
+    color: #40172b;
+    margin: 7px 0 12px;
+}
+
+.price {
+    display: block;
+    font-size: 15px;
+    color: #9b294c;
+    margin: 10px 0 15px;
+}
+
+/* ORDER BUTTON */
+
+.order-btn {
+    width: 100%;
+    padding: 13px 5px;
+    border: 1px solid #861331;
+    background: white;
+    color: #861331;
+    font-size: 11px;
+    letter-spacing: 1px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.order-btn:hover {
+    background: #861331;
+    color: white;
+}
+
+
+/* DESKTOP */
+
+@media (min-width: 900px) {
+
+    .hero {
+        height: 650px;
+    }
+
+    .products-container {
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+        gap: 30px;
+    }
+
+    .product-image {
+        height: 320px;
+    }
+
+    .products {
+        padding: 80px 8%;
+    }
+
+}
+
+
+/* SMALL MOBILE */
+
+@media (max-width: 480px) {
+
+    .navbar {
+        height: 75px;
+        padding: 0 18px;
+    }
+
+    .logo img {
+        width: 110px;
+        height: 65px;
+    }
+
+    .nav-links {
+        top: 75px;
+    }
+
+    .hero {
+        height: 390px;
+    }
+
+    .hero-btn {
+        padding: 16px 35px;
+        font-size: 14px;
+    }
+
+    .products {
+        padding: 40px 5%;
+    }
+
+    .product-image {
+        height: 200px;
+    }
+
+    .product-info h3 {
+        font-size: 16px;
+    }
+
+    .product-info p {
+        font-size: 12px;
+    }
+
+    .price {
+        font-size: 13px;
+    }
+
+    .section-heading h2 {
+        font-size: 28px;
+    }
+
+}
