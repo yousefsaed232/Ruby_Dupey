@@ -171,7 +171,7 @@ Name: ${name}
 Phone: ${phone}
 Governorate: ${governorate}
 Address: ${address}
-Google Maps Location: ${location}
+// Google Maps Location: ${location}
 
 ORDER DETAILS
 `;
@@ -265,29 +265,29 @@ function selectLocation(lat, lng) {
     });
 }
 
-map.on("click", function (e) {
-    selectLocation(e.latlng.lat, e.latlng.lng);
-});
+// map.on("click", function (e) {
+//     selectLocation(e.latlng.lat, e.latlng.lng);
+// });
 
-document.getElementById("locateMe").addEventListener("click", function () {
+// document.getElementById("locateMe").addEventListener("click", function () {
 
-    if (!navigator.geolocation) {
-        alert("Your browser does not support location services.");
-        return;
-    }
+//     if (!navigator.geolocation) {
+//         alert("Your browser does not support location services.");
+//         return;
+//     }
 
-    navigator.geolocation.getCurrentPosition(
-        function (position) {
+//     navigator.geolocation.getCurrentPosition(
+//         function (position) {
 
-            const lat = position.coords.latitude;
-            const lng = position.coords.longitude;
+//             const lat = position.coords.latitude;
+//             const lng = position.coords.longitude;
 
-            map.setView([lat, lng], 16);
+//             map.setView([lat, lng], 16);
 
-            selectLocation(lat, lng);
-        },
-        function () {
-            alert("Please allow location access or select your location manually on the map.");
-        }
-    );
-});
+//             selectLocation(lat, lng);
+//         },
+//         function () {
+//             alert("Please allow location access or select your location manually on the map.");
+//         }
+//     );
+// });
